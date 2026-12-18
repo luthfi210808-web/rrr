@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Raihan Fatahillah C | Portofolio</title>
+  <meta name="description" content="Portofolio Raihan Fatahillah C, siswa XII TKJ 1 SMK Yadika Tanjungsari yang tertarik pada jaringan komputer.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.min.js" defer></script>
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <div class="loader" id="loader" aria-hidden="true"><span></span></div>
+
+  <header class="nav" id="nav">
+    <div class="container nav__in">
+      <a href="#home" class="logo">raihan<b>.</b>fc</a>
+      <nav class="menu" id="menu" aria-label="Navigasi utama">
+        <span class="indicator" id="indicator"></span>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="icon-btn" id="theme" aria-label="Ganti tema"><i data-lucide="sun"></i></button>
+      <button class="icon-btn burger" id="burger" aria-label="Buka menu" aria-expanded="false"><i data-lucide="menu"></i></button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="grid-bg" aria-hidden="true"></div>
+      <div class="container hero__in">
+        <div class="hero__text">
+          <p class="muted">Halo, saya</p>
+          <h1>Raihan<br>Fatahillah C</h1>
+          <p class="role">IT Networking Enthusiast | SMK Student</p>
+          <p class="lead">Siswa XII TKJ 1 SMK Yadika Tanjungsari. Pernah menjalani PKL di Kominfo Sumedang dan berlatih membuat kabel jaringan LAN.</p>
+          <div class="cta">
+            <a href="#projects" class="btn btn--primary">Explore My Work</a>
+            <a href="assets/cv.pdf" class="btn btn--ghost" id="cv" download><i data-lucide="download"></i>Download CV</a>
+          </div>
+          <!-- Urutan kabel RJ45 (T568B): elemen visual khas jurusan TKJ -->
+          <div class="pins" aria-hidden="true">
+            <i style="--c:#f59e42" class="s"></i><i style="--c:#f59e42"></i><i style="--c:#4ade80" class="s"></i><i style="--c:#38bdf8"></i>
+            <i style="--c:#38bdf8" class="s"></i><i style="--c:#4ade80"></i><i style="--c:#a16207" class="s"></i><i style="--c:#a16207"></i>
+          </div>
+        </div>
+        <div class="hero__photo">
+          <div class="frame">
+            <span class="initials" aria-hidden="true">RF</span>
+            <img src="assets/images/profile.jpg" alt="Foto Raihan Fatahillah C" width="360" height="450" onerror="this.remove()">
+          </div>
+          <span class="chip chip--a">RJ45</span>
+          <span class="chip chip--b">LAN</span>
+          <span class="chip chip--c">TKJ</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="container about">
+        <div class="reveal">
+          <h2>Tentang saya</h2>
+          <p>Saya Raihan, siswa jurusan Teknik Komputer dan Jaringan di SMK Yadika Tanjungsari. Saya tertarik pada dunia jaringan komputer dan senang berlatih langsung, mulai dari merakit kabel LAN sampai mengoperasikan aplikasi perkantoran.</p>
+          <p>Website ini menyediakan informasi, pengetahuan, dan inspirasi yang bermanfaat, dengan tampilan modern dan sederhana agar pengunjung mudah dan nyaman mencari informasi.</p>
+        </div>
+        <div class="cards reveal">
+          <div class="card"><i data-lucide="graduation-cap"></i><h3>Pendidikan</h3><p>SMK Yadika Tanjungsari</p></div>
+          <div class="card"><i data-lucide="network"></i><h3>Jurusan</h3><p>XII TKJ 1</p></div>
+          <div class="card"><i data-lucide="building-2"></i><h3>PKL</h3><p>Kominfo Sumedang</p></div>
+          <div class="card"><i data-lucide="heart"></i><h3>Minat</h3><p>Jaringan komputer</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section section--alt" id="skills">
+      <div class="container">
+        <h2 class="reveal">Skills</h2>
+        <div class="skills">
+          <div class="reveal">
+            <h3>Teknis</h3>
+            <ul class="tags">
+              <li><i data-lucide="file-spreadsheet"></i>Microsoft Word &amp; Excel</li>
+              <li><i data-lucide="cable"></i>Crimping kabel UTP RJ45</li>
+              <li><i data-lucide="monitor"></i>Mengoperasikan komputer</li>
+            </ul>
+          </div>
+          <div class="reveal">
+            <h3>Non-teknis</h3>
+            <!-- Data contoh: ganti sesuai kemampuan Raihan -->
+            <ul class="tags">
+              <li><i data-lucide="users"></i>Teamwork</li>
+              <li><i data-lucide="message-circle"></i>Komunikasi</li>
+              <li><i data-lucide="puzzle"></i>Problem solving</li>
+              <li><i data-lucide="clock"></i>Manajemen waktu</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects">
+      <div class="container">
+        <h2 class="reveal">Projects</h2>
+        <div class="projects">
+          <article class="project reveal">
+            <div class="project__art"><i data-lucide="cable"></i></div>
+            <h3>Praktik pembuatan kabel LAN</h3>
+            <p>Membuat kabel jaringan LAN dengan crimping konektor RJ45 pada kabel UTP.</p>
+            <ul class="tags tags--sm"><li>UTP</li><li>RJ45</li><li>LAN</li></ul>
+          </article>
+          <article class="project project--empty reveal">
+            <div class="project__art"><i data-lucide="plus"></i></div>
+            <h3>Proyek berikutnya</h3>
+            <p>Tempat untuk proyek baru. Salin blok article ini di index.html dan isi dengan karya Raihan.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section section--alt" id="experience">
+      <div class="container">
+        <h2 class="reveal">Experience</h2>
+        <ol class="timeline">
+          <li class="reveal"><h3>XII TKJ 1, SMK Yadika Tanjungsari</h3><p>Mempelajari Teknik Komputer dan Jaringan.</p></li>
+          <li class="reveal"><h3>PKL di Kominfo Sumedang</h3><p>Menjalani praktik kerja lapangan di Kominfo Sumedang.</p></li>
+          <li class="reveal"><h3>Praktik kabel jaringan LAN</h3><p>Melakukan praktik pembuatan kabel jaringan LAN.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section" id="contact">
+      <div class="container contact">
+        <div class="reveal">
+          <h2>Mari terhubung</h2>
+          <p>Hubungi Raihan lewat salah satu kanal berikut.</p>
+          <div class="links">
+            <a class="btn btn--ghost" href="https://wa.me/6281573052750" target="_blank" rel="noopener"><i data-lucide="message-circle"></i>WhatsApp</a>
+            <a class="btn btn--ghost" href="mailto:email@contoh.com"><i data-lucide="mail"></i>Email</a>
+            <a class="btn btn--ghost" href="https://instagram.com/raihannfat" target="_blank" rel="noopener"><i data-lucide="instagram"></i>Instagram</a>
+            <a class="btn btn--ghost" href="https://github.com/username" target="_blank" rel="noopener"><i data-lucide="github"></i>GitHub</a>
+          </div>
+        </div>
+        <form class="form reveal" id="form" novalidate>
+          <label>Nama<input type="text" name="name" autocomplete="name"><small></small></label>
+          <label>Email<input type="email" name="email" autocomplete="email"><small></small></label>
+          <label>Pesan<textarea name="message" rows="4"></textarea><small></small></label>
+          <button class="btn btn--primary" type="submit">Kirim pesan</button>
+          <p class="note" id="status" role="status">Catatan: form ini baru memvalidasi data di browser. Untuk mengirim pesan sungguhan, hubungkan ke layanan pihak ketiga seperti Formspree atau Web3Forms, atau ke backend sendiri.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__in">
+      <p>&copy; <span id="year">2026</span> Raihan Fatahillah C</p>
+      <div class="social">
+        <a href="https://wa.me/6281573052750" aria-label="WhatsApp" target="_blank" rel="noopener"><i data-lucide="message-circle"></i></a>
+        <a href="https://instagram.com/raihannfat" aria-label="Instagram" target="_blank" rel="noopener"><i data-lucide="instagram"></i></a>
+        <a href="https://github.com/username" aria-label="GitHub" target="_blank" rel="noopener"><i data-lucide="github"></i></a>
+      </div>
+      <button class="icon-btn" id="top" aria-label="Kembali ke atas"><i data-lucide="arrow-up"></i></button>
+    </div>
+  </footer>
+</body>
+</html>
